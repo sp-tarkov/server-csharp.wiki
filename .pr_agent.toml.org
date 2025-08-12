@@ -34,3 +34,5 @@ Each pull request title should be added to the "Unreleased" section of the `CHAN
 - "Security" in case of vulnerabilities.
 Each pull request title should end with a link back to the pull request:
 > Remove unused dependencies and improve code quality [#544](https://github.com/sp-tarkov/server-csharp/pull/544)
+"""
+```
